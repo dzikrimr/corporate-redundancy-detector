@@ -1,5 +1,7 @@
 # 🏢 Corporate Redundancy Detector
 
+> **Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan**
+
 Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
@@ -21,6 +23,8 @@ Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departeme
 
 **Corporate Redundancy Detector** adalah sistem berbasis AI yang dirancang untuk membantu perusahaan mengidentifikasi dan mencegah redundansi proyek antar departemen. Sistem ini menggunakan teknologi *Natural Language Processing* dan *Machine Learning* untuk menganalisis deskripsi proyek dan mendeteksi kesamaan konten secara otomatis.
 
+> ⚠️ **Catatan Implementasi**: Sistem ini menggunakan dataset Banking77 dari Hugging Face sebagai **contoh implementasi**. Dataset dan kategori dapat disesuaikan dengan industri dan kebutuhan spesifik perusahaan Anda.
+
 ### 🎨 Visualisasi Dashboard
 ![Heatmap Tabrakan Proyek](reports/heatmap_tabrakan.png)
 
@@ -36,8 +40,10 @@ Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departeme
 
 ### 🏷️ **Klasifikasi Kategori Proyek**
 - 77 kategori proyek banking yang telah dilatih
-- Model AI yang terlatih menggunakan Banking77 dataset
+- Model AI yang terlatih menggunakan Banking77 dataset dari Hugging Face
 - Format nama kategori yang mudah dibaca
+- **🗃️ Dataset dapat disesuaikan** dengan industri perusahaan Anda
+- Contoh kategori: activate_my_card, age_limit, apple_pay_or_google_pay, dll.
 
 ### 📈 **Visualisasi Interaktif**
 - **Heatmap Tabrakan**: Memvisualisasikan konflik proyek antar departemen
@@ -166,6 +172,41 @@ Tetap simpan? (y/n): n
 ❌ Proyek dibatalkan.
 ```
 
+### 5. **Konfigurasi Dataset dan Kategori**
+
+**Dataset Banking77 (Contoh):**
+- Sistem saat ini menggunakan dataset Banking77 dari Hugging Face
+- 77 kategori proyek banking yang telah terlatih
+- Dataset ini sebagai **contoh implementasi** saja
+
+**Menyesuaikan dengan Industri Anda:**
+
+1. **Ganti File Kategori**
+   ```python
+   # Edit file: data/banking77_labels.py
+   # Ganti array BANKING_LABELS dengan kategori perusahaan Anda
+   COMPANY_LABELS = [
+       "pengembangan_website",
+       "aplikasi_mobile", 
+       "analisis_data",
+       "sistem_keamanan",
+       # ... kategori lainnya
+   ]
+   ```
+
+2. **Latih Model Sendiri** (Optional)
+   ```python
+   # Untuk hasil optimal, latih model dengan data perusahaan Anda
+   from sentence_transformers import SentenceTransformer, losses
+   from transformers import TrainingArguments, Trainer
+   ```
+
+3. **Dataset Custom**
+   ```python
+   # Ganti dataset Hugging Face dengan data internal
+   dataset = load_dataset("your_company_dataset")
+   ```
+
 ## 📊 Hasil Analisis
 
 ### 📈 Heatmap Tabrakan Proyek
@@ -195,7 +236,7 @@ Tetap simpan? (y/n): n
 | **matplotlib** | Latest | Visualisasi data |
 | **seaborn** | Latest | Visualisasi statistik |
 | **torch** | Latest | Framework deep learning |
-| **datasets** | Latest | Library untuk dataset Banking77 |
+| **datasets** | Latest | Library untuk dataset Banking77 dari Hugging Face |
 
 ## 📁 Struktur Proyek
 

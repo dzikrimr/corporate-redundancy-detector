@@ -1,0 +1,1 @@
+Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan. Menggunakan sentence transformers untuk analisis semantik dan machine learning untuk klasifikasi kategori proyek.
