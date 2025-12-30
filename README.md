@@ -7,6 +7,8 @@ Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departeme
 
 **Corporate Redundancy Detector** adalah sistem berbasis AI yang dirancang untuk membantu perusahaan mengidentifikasi dan mencegah redundansi proyek antar departemen. Sistem ini menggunakan teknologi *Natural Language Processing* dan *Machine Learning* untuk menganalisis deskripsi proyek dan mendeteksi kesamaan konten secara otomatis.
 
+> ⚠️ **Catatan Implementasi**: Sistem ini menggunakan dataset Banking77 dari Hugging Face sebagai **contoh implementasi**. Dataset dan kategori dapat disesuaikan dengan industri dan kebutuhan spesifik perusahaan.
+
 ### 🎨 Visualisasi Dashboard
 ![Heatmap Tabrakan Proyek](reports/heatmap_tabrakan.png)
 
@@ -24,6 +26,8 @@ Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departeme
 - 77 kategori proyek banking yang telah dilatih
 - Model AI yang terlatih menggunakan Banking77 dataset
 - Format nama kategori yang mudah dibaca
+- **🗃️ Dataset dapat disesuaikan** dengan industri perusahaan Anda
+- Contoh kategori: activate_my_card, age_limit, apple_pay_or_google_pay, dll.
 
 ### 📈 **Visualisasi Interaktif**
 - **Heatmap Tabrakan**: Memvisualisasikan konflik proyek antar departemen
@@ -181,7 +185,7 @@ Tetap simpan? (y/n): n
 | **matplotlib** | Latest | Visualisasi data |
 | **seaborn** | Latest | Visualisasi statistik |
 | **torch** | Latest | Framework deep learning |
-| **datasets** | Latest | Library untuk dataset Banking77 |
+| **datasets** | Latest | Library untuk dataset Banking77 dari Hugging Face |
 
 ## 📁 Struktur Proyek
 
@@ -200,5 +204,3 @@ corporate-redundancy-detector/
 ```
 
 
-
-*Corporate Redundancy Detector - Mengoptimalkan Inovasi, Mencegah Duplikasi*
