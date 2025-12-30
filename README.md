@@ -1,6 +1,4 @@
-# 🏢 Corporate Redundancy Detector
-
-> **Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan**
+# Corporate Redundancy Detector
 
 Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan
 
