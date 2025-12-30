@@ -2,20 +2,6 @@
 
 Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departemen dalam Perusahaan
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![AI](https://img.shields.io/badge/AI-Sentence--Transformers-orange.svg)
-
-## 📋 Daftar Isi
-
-- [Gambaran Umum](#gambaran-umum)
-- [Fitur Utama](#fitur-utama)
-- [Arsitektur Sistem](#arsitektur-sistem)
-- [Instalasi](#instalasi)
-- [Cara Penggunaan](#cara-penggunaan)
-- [Hasil Analisis](#hasil-analisis)
-- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
-- [Kontribusi](#kontribusi)
 
 ## 🎯 Gambaran Umum
 
@@ -213,47 +199,6 @@ corporate-redundancy-detector/
     └── cluster_plot.png       # Laporan cluster plot
 ```
 
-## 🎯 Roadmap Pengembangan
 
-- [ ] **Dashboard Web Interface** - Interface web yang lebih user-friendly
-- [ ] **Database Integration** - Integrasi dengan database perusahaan
-- [ ] **API Development** - REST API untuk integrasi sistem lain
-- [ ] **Custom Categories** - Kategori khusus untuk industri tertentu
-- [ ] **Real-time Monitoring** - Monitoring redundansi secara real-time
-- [ ] **Advanced Analytics** - Analisis lebih mendalam dengan insights
-
-## 🏆 Keunggulan Sistem
-
-1. **AI-Powered**: Menggunakan state-of-the-art transformer models
-2. **User-Friendly**: Interface yang mudah digunakan
-3. **Visual**: Memberikan insight melalui visualisasi yang informatif
-4. **Configurable**: Threshold dan parameter dapat disesuaikan
-5. **Comprehensive**: Analisis mendalam dengan multiple metrics
-
-## 🤝 Kontribusi
-
-Kontribusi sangat diterima! Silakan:
-
-1. Fork repository ini
-2. Buat branch untuk feature baru (`git checkout -b feature/AmazingFeature`)
-3. Commit perubahan (`git commit -m 'Add some AmazingFeature'`)
-4. Push ke branch (`git push origin feature/AmazingFeature`)
-5. Buka Pull Request
-
-## 📄 Lisensi
-
-Proyek ini dilisensikan di bawah MIT License - lihat file [LICENSE](LICENSE) untuk detail.
-
-## 📞 Dukungan
-
-Jika Anda memiliki pertanyaan atau butuh bantuan, silakan:
-
-- Buat issue di repository
-- Hubungi tim pengembangan
-- Baca dokumentasi tambahan
-
----
-
-**Dibuat dengan ❤️ untuk efisiensi perusahaan yang lebih baik**
 
 *Corporate Redundancy Detector - Mengoptimalkan Inovasi, Mencegah Duplikasi*
