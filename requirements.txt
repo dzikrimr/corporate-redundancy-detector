@@ -1,0 +1,7 @@
+datasets
+sentence-transformers
+pandas
+matplotlib
+seaborn
+scikit-learn
+torch
