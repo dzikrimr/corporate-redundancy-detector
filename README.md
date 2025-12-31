@@ -9,12 +9,6 @@ Sistem AI Cerdas untuk Mendeteksi dan Mencegah Redundansi Proyek Antar Departeme
 
 > ⚠️ **Catatan Implementasi**: Sistem ini menggunakan dataset Banking77 dari Hugging Face sebagai **contoh implementasi**. Dataset dan kategori dapat disesuaikan dengan industri dan kebutuhan spesifik perusahaan.
 
-### 🎨 Visualisasi Dashboard
-![Heatmap Tabrakan Proyek](reports/heatmap_tabrakan.png)
-
-### 📊 Cluster Analysis
-![Cluster Plot Proyek](reports/cluster_plot.png)
-
 ## ✨ Fitur Utama
 
 ### 🔍 **Deteksi Redundansi Otomatis**
